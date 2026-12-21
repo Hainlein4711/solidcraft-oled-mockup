@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "oled-mockup",
+  "name": "OLED Mockup",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.68.0",
+  "summary": "Interactive 128x64 live OLED display mockup on 3D model faces with WGSL pixel-matrix shader, bloom, dual-color zone, and custom XBM/BMP/JSON loading.",
+  "description": "README.md",
+  "category": "electronics",
+  "tags": [
+    "oled",
+    "display",
+    "mockup",
+    "screen",
+    "shader",
+    "electronics",
+    "enclosure",
+    "iot"
+  ],
+  "permissions": [],
+  "files": [
+    { "asset": "oled-mockup-0.1.0.zip", "role": "package" },
+    { "path": "images/workshop-card.png", "role": "image" },
+    { "path": "images/scene-smarthome.png", "role": "image" },
+    { "path": "images/scene-klipper.png", "role": "image" },
+    { "path": "images/scene-simrig.png", "role": "image" },
+    { "path": "images/scene-menu.png", "role": "image" },
+    { "path": "images/oled-module-3d.png", "role": "image" },
+    { "path": "images/oled-buttonbox-3d.png", "role": "image" }
+  ]
+}

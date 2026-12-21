@@ -1,0 +1,6 @@
+crate/target/
+oled-mockup/oled-mockup.wasm
+oled-mockup.zip
+oled-mockup-*.zip
+SHA256SUMS.txt
+out/
