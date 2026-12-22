@@ -36,6 +36,10 @@ The plugin requests no folder access, no command groups, and no network permissi
 }
 ```
 
+## In SolidCraft
+
+![OLED Mockup in SolidCraft](images/in-app.png)
+
 ## Previews
 
 | Smart Home Node (Dual-Color) | Klipper Printer Status (Ice Blue) | Sim Rig Telemetry (Dual-Color) |
