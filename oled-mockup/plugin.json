@@ -1,7 +1,7 @@
 {
   "id": "oled-mockup",
   "name": "OLED Mockup",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "min_host_version": "0.68.0",
   "description": "Interactive 128x64 live OLED display mockup for 3D enclosure and hardware faces, with WGSL pixel-matrix shader, dual-color zone, bloom and custom XBM/BMP/JSON loading.",
   "capabilities": [
