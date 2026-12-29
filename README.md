@@ -18,13 +18,15 @@ The plugin requests no folder access, no command groups, and no network permissi
 
 ## Usage
 
-1. Select a display face on your enclosure or reference part (for example a `0.96"` or `1.3"` OLED module from Reference Parts, or the OLED window on a Smart Home / Sim Rig plate).
+1. Click one single face in the 3D view to select it: the display face on your enclosure or reference part (for example a `0.96"` or `1.3"` OLED module from Reference Parts, or the OLED window on a Smart Home / Sim Rig plate).
 2. Choose **Plugins › OLED Mockup › OLED Mockup on Face** (or **OLED Mockup on Face with Bitmap or JSON layout…** to load your own `.xbm`, `.bmp`, or `.json` file).
 3. While the screen has focus:
    - `ArrowLeft` / `ArrowRight` (or click): switch between **Smart Home Node**, **Klipper Printer Status**, **Sim Rig Telemetry**, **Rotary Encoder Menu**, and your loaded file.
    - `ArrowUp` / `ArrowDown` + `Enter`: navigate and toggle items in the **Rotary Encoder Menu**.
    - `Space` / `R`: pause or reset.
 4. Tune **Brightness**, **Pixel matrix gap**, **OLED glow**, and **Color mode** (White / Ice Blue / Dual-Color 16px Yellow + 48px Cyan / Amber) live via the sliders on the plugin's card in **Preferences › Plugins**.
+
+**“Select a face to show OLED Mockup on”?** SolidCraft shows this message when the selection isn't exactly one face, for example when the whole body is selected (every side is highlighted). Press `Esc` to clear the selection, click the face itself in the 3D view so that only that face is highlighted, then start OLED Mockup again.
 
 ## Custom JSON layout format
 
